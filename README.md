@@ -42,6 +42,6 @@ Durante o desenvolvimento, pratiquei conceitos importantes como manipulação do
 
 Esse projeto foi uma experiência muito importante, não só pelo aprendizado técnico, mas também por me permitir explorar minha criatividade e começar a construir minha identidade como desenvolvedora.
 
-## 💡 Considerações finais
+## Considerações finais
 
 Este portfólio ainda pode evoluir bastante, mas já representa um passo muito importante na minha trajetória na área de tecnologia. É o começo de algo maior, que pretendo continuar desenvolvendo com o tempo.
